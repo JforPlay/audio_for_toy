@@ -12444,11 +12444,11 @@
         "skill",
         "warcry"
       ],
-      "mtime_ns": 1785996854372665281
+      "mtime_ns": 1778796324036122095
     },
     "cv-10312": {
       "size": 3719840,
-      "mtime_ns": 1795063701175803958,
+      "mtime_ns": 1796278013261719209,
       "md5": "60cd999d5e64aa8f7d58652276c6ac5e",
       "category": "cv",
       "group_key": "10312",
@@ -83589,11 +83589,11 @@
         "warcry",
         "warcry_2"
       ],
-      "mtime_ns": 1785996858582589285
+      "mtime_ns": 1778796329481462371
     },
     "cv-40804": {
       "size": 5137792,
-      "mtime_ns": 1795664862170033473,
+      "mtime_ns": 1796278013397722027,
       "md5": "a538f0e7f8243b8e33a47415f85a9b8c",
       "category": "cv",
       "group_key": "40804",
@@ -99809,11 +99809,11 @@
         "skill",
         "warcry"
       ],
-      "mtime_ns": 1785996835743314913
+      "mtime_ns": 1778796332564880495
     },
     "cv-69902": {
       "size": 7543072,
-      "mtime_ns": 1795063701239805123,
+      "mtime_ns": 1796278013349721033,
       "md5": "02fc9207921863bf9e5ce7b57900dc36",
       "category": "cv",
       "group_key": "69902",
@@ -108605,11 +108605,11 @@
         "skill",
         "warcry"
       ],
-      "mtime_ns": 1785996856986290872
+      "mtime_ns": 1778796341764558503
     },
     "cv-80702": {
       "size": 6239488,
-      "mtime_ns": 1795063701263805559,
+      "mtime_ns": 1796278013453723188,
       "md5": "20986b578052081540b0ff41a39bd177",
       "category": "cv",
       "group_key": "80702",
@@ -169118,7 +169118,7 @@
     },
     "cv-970114-battle": {
       "size": 185088,
-      "mtime_ns": 1795664861925624495,
+      "mtime_ns": 1796278013189945415,
       "md5": "3bedce09a2390ec94a975a9e3408aee9",
       "category": "cv",
       "group_key": "970114",
@@ -169139,7 +169139,7 @@
     },
     "cv-970114": {
       "size": 2273824,
-      "mtime_ns": 1795664862028557497,
+      "mtime_ns": 1796278013393721944,
       "md5": "1c47c1b1c9ff77c51994d481f38767f3",
       "category": "cv",
       "group_key": "970114",
@@ -169190,6 +169190,19 @@
         "touch_2",
         "touch_head",
         "upgrade"
+      ]
+    },
+    "cv-970114-gift": {
+      "size": 50368,
+      "mtime_ns": 1796278013205718057,
+      "md5": "fb3b7a95ef99524e0448715d2a3ed08d",
+      "category": "misc",
+      "group_key": null,
+      "outputs": [
+        "misc/cv-970114-gift/present_like.opus"
+      ],
+      "cues": [
+        "present_like"
       ]
     }
   }
