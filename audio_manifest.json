@@ -36989,16 +36989,19 @@
         "skill",
         "warcry"
       ],
-      "mtime_ns": 1778796325682695966
+      "mtime_ns": 1785996827672295723
     },
     "cv-20204": {
-      "size": 3555200,
-      "md5": "295b9f42debdf88748fc33d004fbe960",
+      "size": 5878432,
+      "mtime_ns": 1796278030474064354,
+      "md5": "642bcdfdf534856ab309bf9fd86387b5",
       "category": "cv",
       "group_key": "20204",
       "outputs": [
         "voiceline/20204/detail.opus",
         "voiceline/20204/detail_1.opus",
+        "voiceline/20204/detail_2.opus",
+        "voiceline/20204/detail_ex1100.opus",
         "voiceline/20204/expedition.opus",
         "voiceline/20204/extra.opus",
         "voiceline/20204/feeling1.opus",
@@ -37007,20 +37010,33 @@
         "voiceline/20204/feeling4.opus",
         "voiceline/20204/feeling5.opus",
         "voiceline/20204/feeling5_1.opus",
+        "voiceline/20204/feeling5_2.opus",
+        "voiceline/20204/feeling5_ex1100.opus",
         "voiceline/20204/get.opus",
         "voiceline/20204/get_1.opus",
+        "voiceline/20204/get_2.opus",
         "voiceline/20204/home.opus",
         "voiceline/20204/home_1.opus",
+        "voiceline/20204/home_2.opus",
+        "voiceline/20204/home_ex1100.opus",
         "voiceline/20204/login.opus",
         "voiceline/20204/login_1.opus",
+        "voiceline/20204/login_2.opus",
+        "voiceline/20204/login_ex1100.opus",
         "voiceline/20204/mail.opus",
         "voiceline/20204/main_1.opus",
         "voiceline/20204/main_1_1.opus",
+        "voiceline/20204/main_1_2.opus",
         "voiceline/20204/main_2.opus",
         "voiceline/20204/main_2_1.opus",
+        "voiceline/20204/main_2_2.opus",
         "voiceline/20204/main_3.opus",
         "voiceline/20204/main_3_1.opus",
+        "voiceline/20204/main_3_2.opus",
         "voiceline/20204/main_4_1.opus",
+        "voiceline/20204/main_4_ex1100.opus",
+        "voiceline/20204/main_5_ex1100.opus",
+        "voiceline/20204/main_6_ex1100.opus",
         "voiceline/20204/mission_complete.opus",
         "voiceline/20204/present_dislike.opus",
         "voiceline/20204/present_like.opus",
@@ -37029,14 +37045,22 @@
         "voiceline/20204/task.opus",
         "voiceline/20204/touch_1.opus",
         "voiceline/20204/touch_1_1.opus",
+        "voiceline/20204/touch_1_2.opus",
+        "voiceline/20204/touch_1_ex1100.opus",
         "voiceline/20204/touch_2.opus",
         "voiceline/20204/touch_2_1.opus",
+        "voiceline/20204/touch_2_2.opus",
+        "voiceline/20204/touch_2_ex1100.opus",
         "voiceline/20204/touch_head.opus",
+        "voiceline/20204/touch_head_2.opus",
+        "voiceline/20204/touch_head_ex1100.opus",
         "voiceline/20204/upgrade.opus"
       ],
       "cues": [
         "detail",
         "detail_1",
+        "detail_2",
+        "detail_ex1100",
         "expedition",
         "extra",
         "feeling1",
@@ -37045,20 +37069,33 @@
         "feeling4",
         "feeling5",
         "feeling5_1",
+        "feeling5_2",
+        "feeling5_ex1100",
         "get",
         "get_1",
+        "get_2",
         "home",
         "home_1",
+        "home_2",
+        "home_ex1100",
         "login",
         "login_1",
+        "login_2",
+        "login_ex1100",
         "mail",
         "main_1",
         "main_1_1",
+        "main_1_2",
         "main_2",
         "main_2_1",
+        "main_2_2",
         "main_3",
         "main_3_1",
+        "main_3_2",
         "main_4_1",
+        "main_4_ex1100",
+        "main_5_ex1100",
+        "main_6_ex1100",
         "mission_complete",
         "present_dislike",
         "present_like",
@@ -37067,12 +37104,17 @@
         "task",
         "touch_1",
         "touch_1_1",
+        "touch_1_2",
+        "touch_1_ex1100",
         "touch_2",
         "touch_2_1",
+        "touch_2_2",
+        "touch_2_ex1100",
         "touch_head",
+        "touch_head_2",
+        "touch_head_ex1100",
         "upgrade"
-      ],
-      "mtime_ns": 1778796325818803164
+      ]
     },
     "cv-20207-battle": {
       "size": 290560,
@@ -40963,11 +41005,11 @@
         "skill",
         "warcry"
       ],
-      "mtime_ns": 1785996835648456560
+      "mtime_ns": 1778796326002949457
     },
     "cv-20235": {
       "size": 7337152,
-      "mtime_ns": 1795664862198328668,
+      "mtime_ns": 1796881946530268649,
       "md5": "c407331eb9ee73e2a8a022edc48dc427",
       "category": "cv",
       "group_key": "20235",
@@ -53137,11 +53179,12 @@
         "warcry_3",
         "warcry_ex1100"
       ],
-      "mtime_ns": 1778796326954597607
+      "mtime_ns": 1785996853369670834
     },
     "cv-30129": {
-      "size": 6620640,
-      "md5": "44f3515a0a7178ce3433268001c45e87",
+      "size": 7873152,
+      "mtime_ns": 1796278030442063726,
+      "md5": "228c4c964ac3a218fdb659c71cf201af",
       "category": "cv",
       "group_key": "30129",
       "outputs": [
@@ -53151,6 +53194,7 @@
         "voiceline/30129/detail_3.opus",
         "voiceline/30129/detail_4.opus",
         "voiceline/30129/detail_5.opus",
+        "voiceline/30129/detail_6.opus",
         "voiceline/30129/detail_ex1100.opus",
         "voiceline/30129/expedition.opus",
         "voiceline/30129/expedition_2.opus",
@@ -53162,6 +53206,7 @@
         "voiceline/30129/feeling3.opus",
         "voiceline/30129/feeling4.opus",
         "voiceline/30129/feeling5.opus",
+        "voiceline/30129/feeling5_6.opus",
         "voiceline/30129/feeling5_ex1100.opus",
         "voiceline/30129/get.opus",
         "voiceline/30129/get_1.opus",
@@ -53169,12 +53214,14 @@
         "voiceline/30129/get_3.opus",
         "voiceline/30129/get_4.opus",
         "voiceline/30129/get_5.opus",
+        "voiceline/30129/get_6.opus",
         "voiceline/30129/home.opus",
         "voiceline/30129/home_1.opus",
         "voiceline/30129/home_2.opus",
         "voiceline/30129/home_3.opus",
         "voiceline/30129/home_4.opus",
         "voiceline/30129/home_5.opus",
+        "voiceline/30129/home_6.opus",
         "voiceline/30129/home_ex1100.opus",
         "voiceline/30129/login.opus",
         "voiceline/30129/login_1.opus",
@@ -53182,6 +53229,7 @@
         "voiceline/30129/login_3.opus",
         "voiceline/30129/login_4.opus",
         "voiceline/30129/login_5.opus",
+        "voiceline/30129/login_6.opus",
         "voiceline/30129/login_ex1100.opus",
         "voiceline/30129/mail.opus",
         "voiceline/30129/mail_4.opus",
@@ -53192,18 +53240,21 @@
         "voiceline/30129/main_1_3.opus",
         "voiceline/30129/main_1_4.opus",
         "voiceline/30129/main_1_5.opus",
+        "voiceline/30129/main_1_6.opus",
         "voiceline/30129/main_2.opus",
         "voiceline/30129/main_2_1.opus",
         "voiceline/30129/main_2_2.opus",
         "voiceline/30129/main_2_3.opus",
         "voiceline/30129/main_2_4.opus",
         "voiceline/30129/main_2_5.opus",
+        "voiceline/30129/main_2_6.opus",
         "voiceline/30129/main_3.opus",
         "voiceline/30129/main_3_1.opus",
         "voiceline/30129/main_3_2.opus",
         "voiceline/30129/main_3_3.opus",
         "voiceline/30129/main_3_4.opus",
         "voiceline/30129/main_3_5.opus",
+        "voiceline/30129/main_3_6.opus",
         "voiceline/30129/main_4.opus",
         "voiceline/30129/main_5_ex1100.opus",
         "voiceline/30129/main_6_ex1100.opus",
@@ -53222,6 +53273,7 @@
         "voiceline/30129/touch_1_3.opus",
         "voiceline/30129/touch_1_4.opus",
         "voiceline/30129/touch_1_5.opus",
+        "voiceline/30129/touch_1_6.opus",
         "voiceline/30129/touch_1_ex1100.opus",
         "voiceline/30129/touch_2.opus",
         "voiceline/30129/touch_2_1.opus",
@@ -53229,9 +53281,11 @@
         "voiceline/30129/touch_2_3.opus",
         "voiceline/30129/touch_2_4.opus",
         "voiceline/30129/touch_2_5.opus",
+        "voiceline/30129/touch_2_6.opus",
         "voiceline/30129/touch_2_ex1100.opus",
         "voiceline/30129/touch_head.opus",
         "voiceline/30129/touch_head_5.opus",
+        "voiceline/30129/touch_head_6.opus",
         "voiceline/30129/touch_head_ex1100.opus",
         "voiceline/30129/upgrade.opus"
       ],
@@ -53242,6 +53296,7 @@
         "detail_3",
         "detail_4",
         "detail_5",
+        "detail_6",
         "detail_ex1100",
         "expedition",
         "expedition_2",
@@ -53253,6 +53308,7 @@
         "feeling3",
         "feeling4",
         "feeling5",
+        "feeling5_6",
         "feeling5_ex1100",
         "get",
         "get_1",
@@ -53260,12 +53316,14 @@
         "get_3",
         "get_4",
         "get_5",
+        "get_6",
         "home",
         "home_1",
         "home_2",
         "home_3",
         "home_4",
         "home_5",
+        "home_6",
         "home_ex1100",
         "login",
         "login_1",
@@ -53273,6 +53331,7 @@
         "login_3",
         "login_4",
         "login_5",
+        "login_6",
         "login_ex1100",
         "mail",
         "mail_4",
@@ -53283,18 +53342,21 @@
         "main_1_3",
         "main_1_4",
         "main_1_5",
+        "main_1_6",
         "main_2",
         "main_2_1",
         "main_2_2",
         "main_2_3",
         "main_2_4",
         "main_2_5",
+        "main_2_6",
         "main_3",
         "main_3_1",
         "main_3_2",
         "main_3_3",
         "main_3_4",
         "main_3_5",
+        "main_3_6",
         "main_4",
         "main_5_ex1100",
         "main_6_ex1100",
@@ -53313,6 +53375,7 @@
         "touch_1_3",
         "touch_1_4",
         "touch_1_5",
+        "touch_1_6",
         "touch_1_ex1100",
         "touch_2",
         "touch_2_1",
@@ -53320,13 +53383,14 @@
         "touch_2_3",
         "touch_2_4",
         "touch_2_5",
+        "touch_2_6",
         "touch_2_ex1100",
         "touch_head",
         "touch_head_5",
+        "touch_head_6",
         "touch_head_ex1100",
         "upgrade"
-      ],
-      "mtime_ns": 1778796327346105701
+      ]
     },
     "cv-30130-battle": {
       "size": 181888,
@@ -168758,7 +168822,7 @@
     },
     "cv-70213-battle": {
       "size": 204000,
-      "mtime_ns": 1795664861923341794,
+      "mtime_ns": 1796881945773003582,
       "md5": "2769aa494b6203fea2282dd8cd5d4ed9",
       "category": "cv",
       "group_key": "70213",
@@ -168781,7 +168845,7 @@
     },
     "cv-70213": {
       "size": 5201632,
-      "mtime_ns": 1795664862157906961,
+      "mtime_ns": 1796881946249819503,
       "md5": "d47eac49749dd5c36b2ba7b28e444c0a",
       "category": "cv",
       "group_key": "70213",
@@ -168878,7 +168942,7 @@
     },
     "cv-70510-battle": {
       "size": 256640,
-      "mtime_ns": 1795664862005050469,
+      "mtime_ns": 1796881945913260230,
       "md5": "bcf2186ee23f1a000d0281d803d61304",
       "category": "cv",
       "group_key": "70510",
@@ -168901,7 +168965,7 @@
     },
     "cv-70510": {
       "size": 5143264,
-      "mtime_ns": 1795664862157906961,
+      "mtime_ns": 1796881946069530766,
       "md5": "78f8ac46b02e54e1c05c72ff9ec89b22",
       "category": "cv",
       "group_key": "70510",
@@ -169000,7 +169064,7 @@
     },
     "cv-70511-battle": {
       "size": 179488,
-      "mtime_ns": 1795664861923341794,
+      "mtime_ns": 1796881945913260230,
       "md5": "9347fbea16a9fcb2601c06edb1ed46ff",
       "category": "cv",
       "group_key": "70511",
@@ -169021,7 +169085,7 @@
     },
     "cv-70511": {
       "size": 4697888,
-      "mtime_ns": 1795664862174075644,
+      "mtime_ns": 1796881946017447353,
       "md5": "87583329538876239ecda3ced1279b8f",
       "category": "cv",
       "group_key": "70511",
@@ -169203,6 +169267,86 @@
       ],
       "cues": [
         "present_like"
+      ]
+    },
+    "bgm-story-magicschool-pv": {
+      "size": 1088544,
+      "mtime_ns": 1796881943452187794,
+      "md5": "0d8779ad5c8a9634c9fac706a70908a9",
+      "category": "bgm",
+      "group_key": null,
+      "outputs": [
+        "bgm/story-magicschool-pv/魔法课间_PV .opus"
+      ],
+      "cues": [
+        "魔法课间_PV "
+      ]
+    },
+    "bgm-story-richang-afterschool": {
+      "size": 1408320,
+      "mtime_ns": 1796881943472235682,
+      "md5": "2c6976cc0107584c92c016c3840aa945",
+      "category": "bgm",
+      "group_key": null,
+      "outputs": [
+        "bgm/story-richang-afterschool/放学后的晴天_AL.opus"
+      ],
+      "cues": [
+        "放学后的晴天_AL"
+      ]
+    },
+    "cv-70213-gift": {
+      "size": 50688,
+      "mtime_ns": 1796881945837272807,
+      "md5": "cda8db32f309aebcae86e6073041382c",
+      "category": "misc",
+      "group_key": null,
+      "outputs": [
+        "misc/cv-70213-gift/present_like.opus"
+      ],
+      "cues": [
+        "present_like"
+      ]
+    },
+    "cv-70510-gift": {
+      "size": 39488,
+      "mtime_ns": 1796881945861115220,
+      "md5": "73a2d42ab736bcc689d0731431388061",
+      "category": "misc",
+      "group_key": null,
+      "outputs": [
+        "misc/cv-70510-gift/present_like.opus"
+      ],
+      "cues": [
+        "present_like"
+      ]
+    },
+    "cv-70511-gift": {
+      "size": 43200,
+      "mtime_ns": 1796881945855277143,
+      "md5": "e792b0a9f02c9fddc9bd63cef40e3825",
+      "category": "misc",
+      "group_key": null,
+      "outputs": [
+        "misc/cv-70511-gift/present_like.opus"
+      ],
+      "cues": [
+        "present_like"
+      ]
+    },
+    "cv-900565": {
+      "size": 40480,
+      "mtime_ns": 1796881945805062244,
+      "md5": "c78ceab0da06c677dee88fd0e6ff7c4f",
+      "category": "cv",
+      "group_key": "900565",
+      "outputs": [
+        "voiceline/900565/zhenli_1.opus",
+        "voiceline/900565/zhenli_2.opus"
+      ],
+      "cues": [
+        "zhenli_1",
+        "zhenli_2"
       ]
     }
   }
