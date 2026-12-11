@@ -169348,6 +169348,82 @@
         "zhenli_1",
         "zhenli_2"
       ]
+    },
+    "cv-970115-battle": {
+      "size": 205984,
+      "mtime_ns": 1796884117852861459,
+      "md5": "c40fd0fe875e573d70cb3d720b9a37d0",
+      "category": "cv",
+      "group_key": "970115",
+      "outputs": [
+        "voiceline/970115/hp.opus",
+        "voiceline/970115/lose.opus",
+        "voiceline/970115/mvp.opus",
+        "voiceline/970115/skill.opus",
+        "voiceline/970115/warcry.opus"
+      ],
+      "cues": [
+        "hp",
+        "lose",
+        "mvp",
+        "skill",
+        "warcry"
+      ]
+    },
+    "cv-970115": {
+      "size": 2382624,
+      "mtime_ns": 1796884117898091366,
+      "md5": "30cfd8fc2527c188f5e3797f5a879505",
+      "category": "cv",
+      "group_key": "970115",
+      "outputs": [
+        "voiceline/970115/detail.opus",
+        "voiceline/970115/expedition.opus",
+        "voiceline/970115/feeling1.opus",
+        "voiceline/970115/feeling2.opus",
+        "voiceline/970115/feeling3.opus",
+        "voiceline/970115/feeling4.opus",
+        "voiceline/970115/feeling5.opus",
+        "voiceline/970115/get.opus",
+        "voiceline/970115/home.opus",
+        "voiceline/970115/login.opus",
+        "voiceline/970115/mail.opus",
+        "voiceline/970115/main_1.opus",
+        "voiceline/970115/main_2.opus",
+        "voiceline/970115/main_3.opus",
+        "voiceline/970115/mission_complete.opus",
+        "voiceline/970115/profile.opus",
+        "voiceline/970115/propose.opus",
+        "voiceline/970115/task.opus",
+        "voiceline/970115/touch_1.opus",
+        "voiceline/970115/touch_2.opus",
+        "voiceline/970115/touch_head.opus",
+        "voiceline/970115/upgrade.opus"
+      ],
+      "cues": [
+        "detail",
+        "expedition",
+        "feeling1",
+        "feeling2",
+        "feeling3",
+        "feeling4",
+        "feeling5",
+        "get",
+        "home",
+        "login",
+        "mail",
+        "main_1",
+        "main_2",
+        "main_3",
+        "mission_complete",
+        "profile",
+        "propose",
+        "task",
+        "touch_1",
+        "touch_2",
+        "touch_head",
+        "upgrade"
+      ]
     }
   }
 }
